@@ -1,0 +1,664 @@
+{
+  "name": "The Battery Ledger battery compliance deadlines",
+  "description": "Every battery regulatory deadline tracked by The Battery Ledger, across the European Union, the United States and Asia-Pacific. Each entry names the instrument it comes from and links to a source that can be opened. Entries marked conditional apply from the date given or a set period after a delegated or implementing act enters into force, whichever is later.",
+  "publisher": "The Battery Ledger",
+  "publisher_url": "https://www.thebatteryledger.com",
+  "documentation": "https://www.thebatteryledger.com/compliance",
+  "licence": "Free to use, including commercially. The only condition is attribution: credit The Battery Ledger and link to https://www.thebatteryledger.com wherever the data is displayed.",
+  "disclaimer": "A summary for orientation, not legal advice. Confirm every entry against the named instrument before relying on it.",
+  "corrections": "editor@thebatteryledger.com",
+  "version": "1.0",
+  "updated": "2026-08-14",
+  "calendar_feeds": {
+    "eu": "https://embed.thebatteryledger.com/eu.ics",
+    "us": "https://embed.thebatteryledger.com/us.ics",
+    "asia": "https://embed.thebatteryledger.com/asia.ics"
+  },
+  "field_notes": {
+    "date": "ISO 8601. The date the obligation applies from, or the date a comment window closes.",
+    "type": "compliance or consultation.",
+    "conditional": "true where the date depends on a delegated or implementing act and may move.",
+    "applies_to": "Kinds of business the obligation lands on: lead, lithium, portable, lmt, ev, recycle, materials. An empty list means it applies to everyone in that market."
+  },
+  "count": 36,
+  "deadlines": [
+    {
+      "id": "eu-20260818-labelling-requirements-begin",
+      "date": "2026-08-18",
+      "region": "EU",
+      "jurisdiction": "European Union",
+      "type": "compliance",
+      "title": "Labelling requirements begin",
+      "detail": "Batteries must bear the general information set out in Part A of Annex VI. Rechargeable portable, LMT and SLI batteries must additionally show capacity. Non-rechargeable portable batteries must show minimum average duration and be marked as non-rechargeable.",
+      "instrument": "Regulation (EU) 2023/1542, Article 13 and Annex VI",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1542-20250731",
+      "conditional": true,
+      "applies_to": [
+        "lead",
+        "lithium",
+        "portable",
+        "lmt",
+        "ev"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/eu-battery-compliance-calendar"
+    },
+    {
+      "id": "eu-20260818-deadline-for-the-article-8-recycled-content-methodology",
+      "date": "2026-08-18",
+      "region": "EU",
+      "jurisdiction": "European Union",
+      "type": "compliance",
+      "title": "Deadline for the Article 8 recycled content methodology",
+      "detail": "The Commission is required to adopt a delegated act establishing the methodology for calculating and verifying recycled content. The 2028 disclosure obligation is measured from the later of 18 August 2028 or 24 months after this act enters into force.",
+      "instrument": "Regulation (EU) 2023/1542, Article 8",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1542-20250731",
+      "conditional": false,
+      "applies_to": [
+        "lead",
+        "lithium",
+        "recycle",
+        "ev"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/eu-battery-compliance-calendar"
+    },
+    {
+      "id": "us-20260824-cpsc-micromobility-comments-close",
+      "date": "2026-08-24",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "consultation",
+      "title": "CPSC micromobility comments close",
+      "detail": "Written comments on the proposed mandatory safety standard for lithium-ion batteries in micromobility products are due under docket CPSC-2025-0012.",
+      "instrument": "Federal Register, 91 FR 38162",
+      "source_url": "https://www.federalregister.gov/documents/2026/06/24/2026-12749/safety-standard-for-lithium-ion-batteries-used-in-micromobility-products-and-electrical-systems-of",
+      "conditional": false,
+      "applies_to": [
+        "lmt",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "us-20260827-black-mass-must-be-sold-to-us-buyers",
+      "date": "2026-08-27",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "Black mass must be sold to US buyers",
+      "detail": "US persons selling covered black mass and tungsten waste and scrap must allocate 100 per cent of monthly sales to US persons, unless BIS has granted an adjustment or exception in advance. Sending material abroad for toll processing is caught.",
+      "instrument": "BIS temporary final rule, 91 FR 50,701",
+      "source_url": "https://www.mondaq.com/unitedstates/export-controls-trade-investment-sanctions/1828950/bis-restricts-exports-of-black-mass-tungsten-waste-and-scrap",
+      "conditional": false,
+      "applies_to": [
+        "recycle",
+        "materials"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "asia-20260901-china-battery-consumption-tax-begins-at-2-per-cent",
+      "date": "2026-09-01",
+      "region": "Asia",
+      "jurisdiction": "Asia-Pacific",
+      "type": "compliance",
+      "title": "China: battery consumption tax begins at 2 per cent",
+      "detail": "Applies to mercury-free primary, nickel-metal hydride, lithium primary, lithium-ion and all-vanadium redox flow batteries. Sodium-ion batteries, solid-state batteries and fuel cells are exempt until 31 December 2028.",
+      "instrument": "Ministry of Finance, General Administration of Customs and State Taxation Administration announcement, 17 July 2026",
+      "source_url": "http://english.scio.gov.cn/pressroom/2026-07/20/content_118607693.html",
+      "conditional": false,
+      "applies_to": [
+        "lithium",
+        "portable",
+        "ev"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/asia-compliance-calendar"
+    },
+    {
+      "id": "us-20260930-california-rechargeable-battery-recycling-act-of-2006-become",
+      "date": "2026-09-30",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "California: Rechargeable Battery Recycling Act of 2006 becomes inoperative",
+      "detail": "The 2006 Act stops operating ahead of its repeal on 1 January 2027, when AB 2440 takes over.",
+      "instrument": "AB 2440, Responsible Battery Recycling Act of 2022",
+      "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB2440",
+      "conditional": false,
+      "applies_to": [
+        "portable",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "asia-20261001-new-south-wales-mandatory-battery-stewardship-scheme-begins",
+      "date": "2026-10-01",
+      "region": "Asia",
+      "jurisdiction": "Asia-Pacific",
+      "type": "compliance",
+      "title": "New South Wales: mandatory battery stewardship scheme begins",
+      "detail": "Australia's first mandatory battery stewardship scheme. Brand owners must join a Product Stewardship Organisation. The scheme has extraterritorial reach, so overseas suppliers selling into New South Wales are captured.",
+      "instrument": "Product Lifecycle Responsibility Regulation 2026 (NSW)",
+      "source_url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2026-0047",
+      "conditional": false,
+      "applies_to": [
+        "portable",
+        "lithium",
+        "lmt"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/asia-compliance-calendar"
+    },
+    {
+      "id": "us-20261104-comments-due-on-the-black-mass-allocation-framework",
+      "date": "2026-11-04",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "consultation",
+      "title": "Comments due on the black mass allocation framework",
+      "detail": "Comments are due on the temporary final rule's framework, and on whether sales requirements should extend to additional recoverable critical minerals and materials.",
+      "instrument": "BIS temporary final rule, 91 FR 50,701",
+      "source_url": "https://www.pillsburylaw.com/en/news-and-insights/commerce-department-export-restrictions-black-mass-electrical-electronic-tungsten-waste-scrap.html",
+      "conditional": false,
+      "applies_to": [
+        "recycle",
+        "materials"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "us-20270101-section-45x-same-facility-and-domestic-content-test",
+      "date": "2027-01-01",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "Section 45X same-facility and domestic content test",
+      "detail": "For tax years beginning after 31 December 2026, a primary component may be treated as sold to an unrelated person only where it is produced in the same facility as the secondary component, the secondary component is sold to an unrelated person, and at least 65 per cent of direct material costs are attributable to US primary components.",
+      "instrument": "26 USC 45X as amended by Public Law 119-21",
+      "source_url": "https://www.law.cornell.edu/uscode/text/26/45X",
+      "conditional": false,
+      "applies_to": [
+        "lithium",
+        "ev",
+        "materials"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "us-20270101-california-ab-2440-stewardship-regime-in-force",
+      "date": "2027-01-01",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "California: AB 2440 stewardship regime in force",
+      "detail": "The programme must achieve a minimum recycling efficiency rate of 60 per cent for rechargeable batteries and 70 per cent for primary batteries. Unlike most state schemes, AB 2440 covers all chemistries.",
+      "instrument": "AB 2440, Responsible Battery Recycling Act of 2022",
+      "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB2440",
+      "conditional": false,
+      "applies_to": [
+        "portable",
+        "lead",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "us-20270108-new-jersey-landfill-disposal-ban-on-propulsion-batteries",
+      "date": "2027-01-08",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "New Jersey: landfill disposal ban on propulsion batteries",
+      "detail": "Solid waste collectors and facilities may not knowingly accept propulsion batteries for disposal unless authorised by NJDEP.",
+      "instrument": "Electric and Hybrid Vehicle Battery Management Act",
+      "source_url": "https://dep.nj.gov/dshw/swpl/ev-battery-management/",
+      "conditional": false,
+      "applies_to": [
+        "ev",
+        "recycle"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "eu-20270218-battery-passport-qr-code-and-removability",
+      "date": "2027-02-18",
+      "region": "EU",
+      "jurisdiction": "European Union",
+      "type": "compliance",
+      "title": "Battery passport, QR code and removability",
+      "detail": "EV batteries, LMT batteries and industrial batteries above 2 kWh must carry a digital battery passport reached by QR code under Article 77. All batteries must be marked with a QR code under Article 13(6). SLI batteries are not given a passport deadline. Article 11 removability applies: end user for portable batteries, independent professional for LMT batteries.",
+      "instrument": "Regulation (EU) 2023/1542, Articles 11, 13 and 77",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1542-20250731",
+      "conditional": false,
+      "applies_to": [
+        "lithium",
+        "lmt",
+        "ev",
+        "portable"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/eu-battery-compliance-calendar"
+    },
+    {
+      "id": "asia-20270331-india-ev-battery-material-recovery-reaches-90-per-cent",
+      "date": "2027-03-31",
+      "region": "Asia",
+      "jurisdiction": "Asia-Pacific",
+      "type": "compliance",
+      "title": "India: EV battery material recovery reaches 90 per cent",
+      "detail": "Material recovery targets for EV batteries reach 90 per cent of dry battery weight for the financial year ending 31 March 2027, up from 70 per cent in FY 2024-25. Lead-acid battery collection targets also reach 90 per cent.",
+      "instrument": "Battery Waste Management Rules 2022, Schedule II",
+      "source_url": "https://wri-india.org/sites/default/files/ConferenceProceeding-WRI-India-Battery-circularity-policy-regulations-implementation-strategies.pdf",
+      "conditional": false,
+      "applies_to": [
+        "ev",
+        "recycle",
+        "lead"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/asia-compliance-calendar"
+    },
+    {
+      "id": "asia-20270401-china-photovoltaic-cell-consumption-tax-begins-at-2-per-cent",
+      "date": "2027-04-01",
+      "region": "Asia",
+      "jurisdiction": "Asia-Pacific",
+      "type": "compliance",
+      "title": "China: photovoltaic cell consumption tax begins at 2 per cent",
+      "detail": "Rising to 4 per cent from 1 April 2028. Perovskite, tandem and gallium arsenide cells remain exempt until the end of 2028. Included because the same announcement governs batteries and photovoltaics.",
+      "instrument": "Ministry of Finance, General Administration of Customs and State Taxation Administration announcement, 17 July 2026",
+      "source_url": "http://english.scio.gov.cn/pressroom/2026-07/20/content_118607693.html",
+      "conditional": false,
+      "applies_to": [
+        "materials"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/asia-compliance-calendar"
+    },
+    {
+      "id": "us-20270701-washington-programme-begins-and-the-retail-prohibition-appli",
+      "date": "2027-07-01",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "Washington: programme begins and the retail prohibition applies",
+      "detail": "Collection sites begin accepting covered portable batteries. Retailers may not sell or distribute them unless the producer participates in an approved plan.",
+      "instrument": "Chapter 173-905 WAC, implementing RCW 70A.555",
+      "source_url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+      "conditional": false,
+      "applies_to": [
+        "portable",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "us-20270701-california-e-waste-reporting-requirements-begin",
+      "date": "2027-07-01",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "California: e-waste reporting requirements begin",
+      "detail": "Manufacturers of covered electronic devices, including battery-embedded products, must report put-on-market data to CalRecycle annually.",
+      "instrument": "SB 1215, expanding the Electronic Waste Recycling Act",
+      "source_url": "https://www.bdlaw.com/publications/california-passes-two-new-laws-to-overhaul-states-battery-extended-producer-responsibility-program-and-broadly-expand-states-e-waste-program/",
+      "conditional": false,
+      "applies_to": [
+        "portable",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "eu-20270818-supply-chain-due-diligence-begins",
+      "date": "2027-08-18",
+      "region": "EU",
+      "jurisdiction": "European Union",
+      "type": "compliance",
+      "title": "Supply chain due diligence begins",
+      "detail": "Due diligence obligations covering the sourcing, processing and trading of cobalt, natural graphite, lithium and nickel take effect. Originally 18 August 2025, moved by Regulation (EU) 2025/1561.",
+      "instrument": "Regulation (EU) 2025/1561, amending Article 48",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2025/1561/oj",
+      "conditional": false,
+      "applies_to": [
+        "lithium",
+        "ev",
+        "materials"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/eu-battery-compliance-calendar"
+    },
+    {
+      "id": "us-20270827-black-mass-allocation-order-expires",
+      "date": "2027-08-27",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "Black mass allocation order expires",
+      "detail": "The Directive Allocation Order expires one year after taking effect, unless BIS adjusts or extends it. BIS may change the dates at any time.",
+      "instrument": "BIS temporary final rule, 91 FR 50,701",
+      "source_url": "https://www.mondaq.com/unitedstates/export-controls-trade-investment-sanctions/1828950/bis-restricts-exports-of-black-mass-tungsten-waste-and-scrap",
+      "conditional": false,
+      "applies_to": [
+        "recycle",
+        "materials"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "asia-20270901-china-battery-consumption-tax-rises-to-4-per-cent",
+      "date": "2027-09-01",
+      "region": "Asia",
+      "jurisdiction": "Asia-Pacific",
+      "type": "compliance",
+      "title": "China: battery consumption tax rises to 4 per cent",
+      "detail": "The rate on the covered battery types doubles, matching the standard rate that applied before the 2015 exemption list. Sodium-ion, solid-state and fuel cells remain exempt until the end of 2028.",
+      "instrument": "Ministry of Finance, General Administration of Customs and State Taxation Administration announcement, 17 July 2026",
+      "source_url": "http://english.scio.gov.cn/pressroom/2026-07/20/content_118607693.html",
+      "conditional": false,
+      "applies_to": [
+        "lithium",
+        "portable",
+        "ev"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/asia-compliance-calendar"
+    },
+    {
+      "id": "eu-20271231-material-recovery-targets-begin",
+      "date": "2027-12-31",
+      "region": "EU",
+      "jurisdiction": "European Union",
+      "type": "compliance",
+      "title": "Material recovery targets begin",
+      "detail": "Minimum recovery of 90 per cent for cobalt, copper, lead and nickel, and 50 per cent for lithium. Material recovery measures how much of a named element is recovered, and is a different measure from recycling efficiency.",
+      "instrument": "Regulation (EU) 2023/1542, Annex XII",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1542-20250731",
+      "conditional": false,
+      "applies_to": [
+        "recycle",
+        "lead",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/eu-battery-compliance-calendar"
+    },
+    {
+      "id": "us-20280101-washington-batteries-must-be-marked-with-the-producer-s-bran",
+      "date": "2028-01-01",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "Washington: batteries must be marked with the producer's brand",
+      "detail": "Retailers may not sell a large format battery, a covered battery or a battery-containing product unless it meets the marking requirements in WAC 173-905-310. Markings must be permanent, clearly visible and legible.",
+      "instrument": "WAC 173-905-310",
+      "source_url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+      "conditional": false,
+      "applies_to": [
+        "portable",
+        "lithium",
+        "lead"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "us-20280101-illinois-disposal-ban-on-covered-batteries",
+      "date": "2028-01-01",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "Illinois: disposal ban on covered batteries",
+      "detail": "Covered batteries may no longer be placed in regular refuse or recycling in Illinois.",
+      "instrument": "Portable and Medium-Format Battery Stewardship Act",
+      "source_url": "https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/batteries.html",
+      "conditional": false,
+      "applies_to": [
+        "portable",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "asia-20280331-india-lithium-ion-collection-reaches-70-per-cent",
+      "date": "2028-03-31",
+      "region": "Asia",
+      "jurisdiction": "Asia-Pacific",
+      "type": "compliance",
+      "title": "India: lithium-ion collection reaches 70 per cent",
+      "detail": "Producers must ensure 70 per cent collection of the lithium-ion and EV batteries they placed on the market, met by collection or by purchasing EPR certificates from CPCB-authorised recyclers. Shortfalls attract Environmental Compensation.",
+      "instrument": "Battery Waste Management Rules 2022, and the CPCB EPR framework",
+      "source_url": "https://wri-india.org/sites/default/files/ConferenceProceeding-WRI-India-Battery-circularity-policy-regulations-implementation-strategies.pdf",
+      "conditional": false,
+      "applies_to": [
+        "lithium",
+        "ev",
+        "recycle"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/asia-compliance-calendar"
+    },
+    {
+      "id": "asia-20280331-india-domestically-recycled-content-becomes-mandatory",
+      "date": "2028-03-31",
+      "region": "Asia",
+      "jurisdiction": "Asia-Pacific",
+      "type": "compliance",
+      "title": "India: domestically recycled content becomes mandatory",
+      "detail": "Batteries manufactured in India must incorporate recycled material recovered from end-of-life batteries processed within India. Imported recyclate does not count toward compliance. Exact percentages are notified by the CPCB in advance.",
+      "instrument": "Battery Waste Management Rules 2022 as amended",
+      "source_url": "https://wri-india.org/sites/default/files/ConferenceProceeding-WRI-India-Battery-circularity-policy-regulations-implementation-strategies.pdf",
+      "conditional": false,
+      "applies_to": [
+        "lithium",
+        "ev",
+        "recycle",
+        "materials"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/asia-compliance-calendar"
+    },
+    {
+      "id": "us-20280601-washington-first-annual-report-due-from-the-stewardship-orga",
+      "date": "2028-06-01",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "Washington: first annual report due from the stewardship organisation",
+      "detail": "The stewardship organisation must report to Ecology on the preceding calendar year, covering collection, transport and recycling methods and the processing technology used.",
+      "instrument": "Chapter 173-905 WAC",
+      "source_url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+      "conditional": false,
+      "applies_to": [
+        "portable",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "eu-20280818-recycled-content-disclosure-begins",
+      "date": "2028-08-18",
+      "region": "EU",
+      "jurisdiction": "European Union",
+      "type": "compliance",
+      "title": "Recycled content disclosure begins",
+      "detail": "Industrial batteries above 2 kWh other than those with exclusively external storage, EV batteries and SLI batteries must disclose recycled cobalt, lead, lithium and nickel. LMT batteries follow from 18 August 2033.",
+      "instrument": "Regulation (EU) 2023/1542, Article 8",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1542-20250731",
+      "conditional": true,
+      "applies_to": [
+        "lead",
+        "lithium",
+        "ev",
+        "recycle"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/eu-battery-compliance-calendar"
+    },
+    {
+      "id": "asia-20281231-china-exemption-for-sodium-ion-solid-state-and-fuel-cells-ex",
+      "date": "2028-12-31",
+      "region": "Asia",
+      "jurisdiction": "Asia-Pacific",
+      "type": "compliance",
+      "title": "China: exemption for sodium-ion, solid-state and fuel cells expires",
+      "detail": "The temporary consumption tax exemption runs out. Unless extended, those chemistries move onto the standard rate from 1 January 2029.",
+      "instrument": "Ministry of Finance, General Administration of Customs and State Taxation Administration announcement, 17 July 2026",
+      "source_url": "http://english.scio.gov.cn/pressroom/2026-07/20/content_118607693.html",
+      "conditional": false,
+      "applies_to": [
+        "lithium",
+        "portable"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/asia-compliance-calendar"
+    },
+    {
+      "id": "us-20290101-washington-medium-format-batteries-join-the-collection-progr",
+      "date": "2029-01-01",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "Washington: medium-format batteries join the collection programme",
+      "detail": "Collection sites begin accepting rechargeable batteries of 11 to 25 pounds or 300 to 2,000 watt-hours, and single-use batteries of 4.4 to 25 pounds. This band captures e-bike and scooter packs.",
+      "instrument": "Chapter 173-905 WAC",
+      "source_url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+      "conditional": false,
+      "applies_to": [
+        "lmt",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "us-20290701-washington-retail-prohibition-extends-to-medium-format-batte",
+      "date": "2029-07-01",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "Washington: retail prohibition extends to medium-format batteries",
+      "detail": "Retailers may not sell or distribute covered medium-format batteries or battery-containing products unless the producer participates in an approved plan.",
+      "instrument": "Chapter 173-905 WAC",
+      "source_url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+      "conditional": false,
+      "applies_to": [
+        "lmt",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "us-20300101-washington-marking-must-show-chemistry-and-the-crossed-out-b",
+      "date": "2030-01-01",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "Washington: marking must show chemistry and the crossed-out bin symbol",
+      "detail": "Batteries must carry the crossed-out wheeled bin symbol and information on battery chemistry, meaning the names, symbols or codes recognised by ANSI, IEC or SAE for the electrochemical system.",
+      "instrument": "WAC 173-905-310",
+      "source_url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+      "conditional": false,
+      "applies_to": [
+        "portable",
+        "lithium",
+        "lead"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "eu-20301231-second-recycling-efficiency-deadline",
+      "date": "2030-12-31",
+      "region": "EU",
+      "jurisdiction": "European Union",
+      "type": "compliance",
+      "title": "Second recycling efficiency deadline",
+      "detail": "Minimum recycling efficiency by average weight rises to 80 per cent for lead-acid batteries and 70 per cent for lithium-based batteries.",
+      "instrument": "Regulation (EU) 2023/1542, Annex XII",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1542-20250731",
+      "conditional": false,
+      "applies_to": [
+        "recycle",
+        "lead",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/eu-battery-compliance-calendar"
+    },
+    {
+      "id": "us-20310101-section-45x-critical-minerals-credit-begins-phasing-out",
+      "date": "2031-01-01",
+      "region": "US",
+      "jurisdiction": "United States",
+      "type": "compliance",
+      "title": "Section 45X critical minerals credit begins phasing out",
+      "detail": "The credit phases out across 2031 to 2033. Under pre-OBBBA law there was no phase-out for applicable critical minerals. Metallurgical coal ends after 2029 and at a reduced rate.",
+      "instrument": "26 USC 45X as amended by Public Law 119-21",
+      "source_url": "https://www.law.cornell.edu/uscode/text/26/45X",
+      "conditional": false,
+      "applies_to": [
+        "materials"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/us-compliance-calendar"
+    },
+    {
+      "id": "eu-20310818-recycled-content-minimums-begin",
+      "date": "2031-08-18",
+      "region": "EU",
+      "jurisdiction": "European Union",
+      "type": "compliance",
+      "title": "Recycled content minimums begin",
+      "detail": "Minimum recycled content of 85 per cent lead, 16 per cent cobalt, 6 per cent lithium and 6 per cent nickel. Applies to industrial batteries above 2 kWh, EV batteries and SLI batteries. LMT batteries are not subject to this tier.",
+      "instrument": "Regulation (EU) 2023/1542, Article 8",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1542-20250731",
+      "conditional": false,
+      "applies_to": [
+        "lead",
+        "lithium",
+        "ev",
+        "recycle"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/eu-battery-compliance-calendar"
+    },
+    {
+      "id": "eu-20311231-second-material-recovery-deadline",
+      "date": "2031-12-31",
+      "region": "EU",
+      "jurisdiction": "European Union",
+      "type": "compliance",
+      "title": "Second material recovery deadline",
+      "detail": "Minimum material recovery rises to 95 per cent for cobalt, copper, lead and nickel, and 80 per cent for lithium.",
+      "instrument": "Regulation (EU) 2023/1542, Annex XII",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1542-20250731",
+      "conditional": false,
+      "applies_to": [
+        "recycle",
+        "materials"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/eu-battery-compliance-calendar"
+    },
+    {
+      "id": "eu-20330818-recycled-content-disclosure-extends-to-lmt-batteries",
+      "date": "2033-08-18",
+      "region": "EU",
+      "jurisdiction": "European Union",
+      "type": "compliance",
+      "title": "Recycled content disclosure extends to LMT batteries",
+      "detail": "The documentation and disclosure provisions that applied to industrial, EV and SLI batteries from 2028 extend to light means of transport batteries.",
+      "instrument": "Regulation (EU) 2023/1542, Article 8",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1542-20250731",
+      "conditional": false,
+      "applies_to": [
+        "lmt",
+        "lithium"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/eu-battery-compliance-calendar"
+    },
+    {
+      "id": "eu-20360818-second-recycled-content-tier",
+      "date": "2036-08-18",
+      "region": "EU",
+      "jurisdiction": "European Union",
+      "type": "compliance",
+      "title": "Second recycled content tier",
+      "detail": "Minimum recycled content rises to 26 per cent cobalt, 12 per cent lithium and 15 per cent nickel, now including LMT batteries. The lead threshold does not rise and remains at 85 per cent.",
+      "instrument": "Regulation (EU) 2023/1542, Article 8",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1542-20250731",
+      "conditional": false,
+      "applies_to": [
+        "lead",
+        "lithium",
+        "ev",
+        "lmt",
+        "recycle"
+      ],
+      "calendar_url": "https://www.thebatteryledger.com/eu-battery-compliance-calendar"
+    }
+  ]
+}
